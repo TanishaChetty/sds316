@@ -24,7 +24,7 @@ The [US Federal and Private Prisons](https://github.com/miolow/US_prisons/blob/m
 
 The [Florida Cities](https://data.census.gov/table/DECENNIALDHC2020.P3?q=P3&g=040XX00US12$1600000&d=DEC+Demographic+and+Housing+Characteristics) dataset is taken from the 2020 census, focusing on cities in Florida.
 
-The dataset [Florida Counties](https://data.census.gov/table/DECENNIALDHC2020.P3?q=P3&g=040XX00US12$0500000&d=DEC+Demographic+and+Housing+Characteristics) dataset is taken from the 2020 census, focusing on counties in Florida.
+The [Florida Counties](https://data.census.gov/table/DECENNIALDHC2020.P3?q=P3&g=040XX00US12$0500000&d=DEC+Demographic+and+Housing+Characteristics) dataset is taken from the 2020 census, focusing on counties in Florida.
 
 
 
