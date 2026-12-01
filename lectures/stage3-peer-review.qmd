@@ -1,5 +1,5 @@
 ---
-title: "LAB TEMPLATE"
+title: "Stage 3 Peer Review"
 subtitle: "Title slide text under big title"
 description: "Template for lab/tech days" # appears in the lecture notes round up
 author: "Nikko Stevens"
