@@ -4,7 +4,7 @@ author:
   - "Jessie Wang"
 date: 2026-09-01
 description: "Stage 1"
-categories: [Investigation, Capture, Trial, Detention, Supervision, Release, Re-entry ]  #  These are some of the categories you might use
+categories: [Florida, Prisons, Prison Locations, Prison Demographics, Florida Demographics, Florida Prisons]  #  These are some of the categories you might use
 image: "images/geography.png"  # Required thumbnail for grid view - CHANGE THIS (this file does not exist ) 
 bibliography: bibliography.bib      
 ---
@@ -30,7 +30,6 @@ The dataset [Florida Counties](https://data.census.gov/table/DECENNIALDHC2020.P3
 
 ## The Process
 
-*Here I'm going to go step by step through the thinking that I did to get to my result*. *You ought to include as many of these as is applicable to your project. You can (and should) reuse some of the work from Stage 2 - that's why you did it!*
 
 ### Data Cleaning & Preprocessing
 
@@ -43,9 +42,7 @@ I also made a dataframe of fips codes for the florida counties, and filtered `al
 
 ### Exploratory Data Analysis
 
-*Add 3 to 5 visualizations (e.g., correlation heatmaps, distribution plots, or scatter plots) that directly informed you analysis.*
-
-An exploration of prison location statistics.
+Here is an exploration of prison location statistics.
 
 #### Total Prisons
 
@@ -450,4 +447,4 @@ As we can infer from these maps, it is also true that people of color in rural t
 
 It all goes back to the passing of the Thriteenth, Fourteenth, and Fifteenth Amendments. That dreaded clause that excluded slavery "except as a punishment for crime" in the Thirteenth Amendment, coupled with the full citizenship under the law and the right to vote from the Fourteenth and Fifteenth Amendments—— these caused conservative legislators to turn to imprisonment to prevent disruption to white supremacist political regimes, and to keep black people in servitude.
 
-During reconstruction, both liberal and conservative apporaches to policing ended up upholding of white supremacy and the continuing to exploit the lower classes. The Republican Govenor, Claude Kirk, launched a "war on crime." A community control called the "White Hats," made up of young black volunteers was created as a response to an insurrection caused by police violence, and was canceled after three of the young officers were arrested. These are just two examples, but there are many more that made the expansion of incarceration possible in florida[@rettig2017cool]. We can effects of this prison expansion in this project.
+During reconstruction, both liberal and conservative apporaches to policing ended up upholding of white supremacy and the continuing to exploit the lower classes. The Republican Govenor, Claude Kirk, launched a "war on crime." A community control called the "White Hats," made up of young black volunteers was created as a response to an insurrection caused by police violence, and was canceled after three of the young officers were arrested. These are just two examples, but there are many more that made the expansion of incarceration possible in florida[@rettig2017cool]. We can see the effects of this prison expansion in this project.
